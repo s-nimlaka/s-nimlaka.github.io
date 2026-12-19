@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sandil Nimlaka | Software, testing and data</title>
+  <meta name="description" content="Portfolio of Sandil Nimlaka, a Computer Science undergraduate in Colombo looking for an internship. Team projects in C#, Java and React, a game AI in Unity, and parallel programs in C, C++ and CUDA, all tested and measured.">
+  <meta name="theme-color" content="#060B16">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Sandil Nimlaka">
+  <meta property="og:title" content="Sandil Nimlaka | Software, testing and data">
+  <meta property="og:description" content="Many cores, one answer. Team projects in C#, Java and React, a game AI in Unity, and parallel programs in C, C++ and CUDA.">
+  <meta property="og:url" content="https://s-nimlaka.github.io/">
+  <meta property="og:image" content="https://s-nimlaka.github.io/assets/og-image.jpg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://s-nimlaka.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Marks the page as running JavaScript (without it, the motion-free layout applies).
+       ?draft shows every item that still needs Sandil's details (see CONTENT-CHECKLIST.md). -->
+  <script>document.documentElement.classList.add('js');try{if(/[?&]draft\b/.test(location.search))document.documentElement.classList.add('draft')}catch(e){}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sandil Nimlaka",
+    "alternateName": "Sandil Nimlaka De Silva",
+    "jobTitle": "Computer Science undergraduate",
+    "url": "https://s-nimlaka.github.io/",
+    "sameAs": [
+      "https://github.com/s-nimlaka",
+      "https://www.linkedin.com/in/sandil-nimlaka-0440022b1/"
+    ],
+    "address": { "@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK" },
+    "knowsAbout": ["C#", "ASP.NET Core", "Java", "Spring Boot", "JavaScript", "React", "MySQL", "PostgreSQL", "Kafka", "Docker", "Azure", "Unity", "Software testing", "Unit testing", "Parallel computing", "MPI", "CUDA", "C", "C++", "Python", "pandas", "SQL", "Power BI", "Data analysis"]
+  }
+  </script>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js" integrity="sha384-R18XzqnxvVLEF+BYfhpmDx30v7eP83fAckyfoRzK7/Uf6nGqufcmsk0eAKo7S3RU" crossorigin="anonymous"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#mission">Skip to content</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__curtain loader__curtain--top"></div>
+    <div class="loader__curtain loader__curtain--bottom"></div>
+    <p class="loader__mark" id="loader-mark">Sandil Nimlaka</p>
+    <span class="loader__line" id="loader-line"><i id="loader-bar"></i></span>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="Sandil Nimlaka, back to the top">
+      <svg class="nav__mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M20 18 L50 64 M50 12 L50 64 M80 18 L50 64" fill="none" stroke="#8DB2FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="80" r="11" fill="#FFC247"/></svg>
+      <span class="nav__name">Sandil Nimlaka</span>
+    </a>
+    <nav class="nav__links" aria-label="Page">
+      <a href="#works">Work</a>
+      <a href="#services">Skills</a>
+      <a href="#profile">Profile</a>
+    </nav>
+    <a class="btn btn--nav" href="#contact">Contact</a>
+  </header>
+
+  <!-- The film. With a clip of Sandil, the title sits on either side of him. -->
+  <div class="cinema" id="cinema">
+    <div class="titlecard" id="titlecard">
+      <h1 class="titlecard__title">
+        <span class="titlecard__col titlecard__col--first" id="title-first">Many cores.</span>
+        <span class="titlecard__col titlecard__col--second" id="title-second">One answer.</span>
+      </h1>
+    </div>
+    <div class="cinema__dim" id="cinema-dim"></div>
+  </div>
+
+  <main id="top">
+    <!-- 1. Hero: Scene 1 -->
+    <section class="reel reel--orbit" data-reel="orbit" aria-label="Introduction">
+      <div class="reel__stage">
+        <p class="act">Act I　Many cores</p>
+        <div class="intro" id="intro" data-in="-1" data-out=".17">
+          <p class="intro__lead">I'm Sandil Nimlaka, a third-year Computer Science student in Colombo. I build software, test it and measure the results, and I'm looking for an internship.</p>
+          <div class="actions">
+            <a class="btn" href="#works">See my work</a>
+            <a class="textlink" href="https://github.com/s-nimlaka" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <p class="caption" data-in=".2" data-out=".44"><span class="ph">Some problems are too big</span><br><span class="ph">for one processor.</span></p>
+        <p class="caption" data-in=".46" data-out=".69"><span class="ph">I split them across many,</span><br><span class="ph">check every answer,</span> <span class="ph">and measure what changed.</span></p>
+        <p class="caption" data-in=".71" data-out=".95"><span class="ph">In a team it's the same:</span><br><span class="ph">I build my part, test it,</span> <span class="ph">and make sure it fits.</span></p>
+      </div>
+    </section>
+
+    <div class="sheet sheet--first">
+      <!-- 2. Stats: every figure comes from his repositories on GitHub. -->
+      <section class="stats" aria-label="In numbers">
+        <dl class="stats__row">
+          <div class="stat">
+            <dt class="stat__value"><span class="stat__year">BSc</span><span class="stat__unit">(Hons)</span></dt>
+            <dd class="stat__label">Computer Science<br>at SLIIT, Year 3</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__value"><span data-count="4">4</span></dt>
+            <dd class="stat__label">team projects, from a hostel<br>platform to a game AI</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__value"><span data-count="75">75</span></dt>
+            <dd class="stat__label">unit tests I wrote<br>for two team projects</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__value"><span data-count="100">100</span><span class="stat__unit">M</span></dt>
+            <dd class="stat__label">matrix cells multiplied<br>on a GPU with CUDA</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- 3. Mission -->
+      <section class="mission" id="mission" aria-labelledby="mission-title">
+        <div class="mission__stage">
+          <h2 class="mission__text" id="mission-title"><span class="ph">Split the work.</span><br><span class="ph">Check the answer.</span><br><span class="ph">Explain the numbers.</span></h2>
+          <p class="mission__note" id="mission-note">Code is only useful when it's correct, and numbers are only useful when someone can explain them. So I get the right answer first, prove it with a check or a test, then explain what the numbers show.</p>
+        </div>
+      </section>
+
+      <!-- 4. Three habits. The glyph for each is the operation it stands for. -->
+      <section class="pillars" id="pillars" aria-labelledby="pillars-title">
+        <div class="pillars__stage">
+          <div class="pillars__track" id="pillars-track">
+            <div class="pillars__intro">
+              <h2 class="vertical-title" id="pillars-title" data-rise><span class="ph">Three habits</span><br><span class="ph">I practise.</span></h2>
+            </div>
+            <article class="pillar">
+              <p class="pillar__kanji" aria-hidden="true"><span class="pillar__line">÷</span><span class="pillar__window"><span class="pillar__fill">÷</span></span></p>
+              <div class="pillar__body">
+                <h3 class="pillar__title"><span class="ph">Split</span> <span class="ph">the work.</span></h3>
+                <p>In my Parallel Computing labs I summed one million numbers across two to eight MPI processes, six different ways. On the hostel platform I split a system the same way: rooms became their own service with their own database, kept in step with the rest by Kafka events.</p>
+              </div>
+            </article>
+            <article class="pillar">
+              <p class="pillar__kanji" aria-hidden="true"><span class="pillar__line">=</span><span class="pillar__window"><span class="pillar__fill">=</span></span></p>
+              <div class="pillar__body">
+                <h3 class="pillar__title"><span class="ph">Check</span> <span class="ph">the answer.</span></h3>
+                <p>Every lab program checks its total against the expected answer, and my timing script keeps the best of five runs so one slow run can't skew the result. In team projects the checks are unit tests: 41 for the hostel platform, and 34 for car rental and places nearby on a booking site.</p>
+              </div>
+            </article>
+            <article class="pillar">
+              <p class="pillar__kanji" aria-hidden="true"><span class="pillar__line">%</span><span class="pillar__window"><span class="pillar__fill">%</span></span></p>
+              <div class="pillar__body">
+                <h3 class="pillar__title"><span class="ph">Explain</span> <span class="ph">the numbers.</span></h3>
+                <p>I plot timings in Python and write down what they show, even when they show nothing: my first speed-up graph was flat because the test machine had a single core. My game AI follows the same rule: every choice it makes comes from a score anyone can read.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Story -->
+      <section class="story" id="story" aria-labelledby="story-title">
+        <div class="sheet__inner">
+          <div class="story__grid">
+            <h2 class="vertical-title" id="story-title" data-rise><span class="ph">A little</span><br><span class="ph">about me.</span></h2>
+            <div class="story__body">
+              <p>My name is Sandil Nimlaka. I live in Colombo, Sri Lanka, and I'm in the third year of a BSc (Hons) in Computer Science at SLIIT, graduating in 2028.</p>
+              <p>In team projects I've built a service for a hostel platform in C# and React, features for a booking site in Spring Boot, a game AI in Unity, and the login and cart for an online shop. In my labs I write parallel programs in C, C++ and CUDA, and chart the results in Python.</p>
+              <p>I'm looking for an internship where I can work on real software and real data, learn from experienced engineers, and be useful from the first week.</p>
+            </div>
+          </div>
+          <p class="story__pull" data-rise><span class="ph">The answer matters.</span><br><span class="ph">So does showing</span> <span class="ph">why it's right.</span></p>
+          <p class="story__end">I can start an internship now: on-site in Colombo, hybrid or remote.</p>
+        </div>
+        <div class="marquee" id="marquee" aria-hidden="true">
+          <div class="marquee__row" id="marquee-row">
+            <span>Software engineering</span><i></i><span>Testing and QA</span><i></i><span>Data analysis</span><i></i>
+            <span>Software engineering</span><i></i><span>Testing and QA</span><i></i><span>Data analysis</span><i></i>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 6. Skills: Scene 2 -->
+    <section class="reel reel--builder" data-reel="builder" id="services" aria-labelledby="services-title">
+      <div class="reel__stage">
+        <p class="act">Act II　The work</p>
+        <h2 class="reel-title" id="services-title" data-in=".02" data-out=".22"><span class="ph">Three things</span> <span class="ph">I do.</span></h2>
+
+        <article class="offer offer--left" data-in=".24" data-out=".47">
+          <h3 class="offer__name">Software</h3>
+          <p class="offer__lead">Services, web apps and parallel programs, built in Agile teams.</p>
+          <ul class="offer__list">
+            <li>Java and Spring Boot</li>
+            <li>C# and ASP.NET Core</li>
+            <li>JavaScript and React</li>
+            <li>MySQL, PostgreSQL and Kafka</li>
+            <li>Docker, GitHub Actions and Azure</li>
+            <li>REST APIs</li>
+            <li>C, C++, MPI and CUDA</li>
+            <li>Unity</li>
+            <li>Git, Jira and Scrum</li>
+          </ul>
+        </article>
+
+        <article class="offer offer--right" data-in=".49" data-out=".72">
+          <h3 class="offer__name">Testing and QA</h3>
+          <p class="offer__lead">Proving the code works, and keeps working.</p>
+          <ul class="offer__list">
+            <li>Unit tests with JUnit and xUnit</li>
+            <li>Mocks with Mockito and NSubstitute</li>
+            <li>Graph coverage and data-flow testing</li>
+            <li>Tests in CI with GitHub Actions</li>
+            <li>Checking results against expected answers</li>
+          </ul>
+        </article>
+
+        <article class="offer offer--left" data-in=".74" data-out=".97">
+          <h3 class="offer__name">Data analysis</h3>
+          <p class="offer__lead">Measuring results and turning them into clear charts.</p>
+          <ul class="offer__list">
+            <li>Python: pandas and NumPy</li>
+            <li>SQL</li>
+            <li>Excel</li>
+            <li>Power BI</li>
+            <li>matplotlib</li>
+            <li>Jupyter and Google Colab</li>
+            <li>Benchmarking and timing</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Work -->
+    <section class="sheet sheet--works" id="works" aria-labelledby="works-title">
+      <div class="sheet__inner sheet__inner--wide">
+        <div class="works-head">
+          <h2 class="heading" id="works-title" data-rise><span class="ph">Pick up</span> <span class="ph">what I've built.</span></h2>
+          <p class="works-head__hint">Drag the windows around. Open one to read the project right here.</p>
+        </div>
+
+        <div class="browser" id="browser">
+          <div class="browser__tabs">
+            <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="tabs" id="tabs">
+              <button class="tab is-active" type="button" id="tab-home">Projects</button>
+            </div>
+          </div>
+          <div class="browser__toolbar">
+            <button class="tool" type="button" id="back" aria-label="Back" disabled>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="address">
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              <span id="address"></span>
+            </div>
+            <button class="tool tool--text" type="button" id="tidy">Tidy up</button>
+          </div>
+
+          <div class="stage" id="stage">
+            <div class="stage__ruler stage__ruler--top" aria-hidden="true"></div>
+            <div class="stage__ruler stage__ruler--left" aria-hidden="true"></div>
+            <div class="stage__guide stage__guide--x" id="guide-x" aria-hidden="true"></div>
+            <div class="stage__guide stage__guide--y" id="guide-y" aria-hidden="true"></div>
+            <div class="stage__thumbs" id="thumbs"></div>
+          </div>
+
+          <div class="browser__status">
+            <span id="status"></span>
+            <span class="browser__coords" id="coords" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="projects-wrap">
+          <h3 class="subheading">Team projects</h3>
+          <p class="projects-wrap__lead">Built in teams at university. Each card says which part was mine and links to the team's code.</p>
+          <div class="projects projects--pairs">
+            <a class="project" href="https://github.com/it24101502/Hostel-Management-System" rel="noopener">
+              <span class="project__img"><img src="assets/works/hostel/pc-thumb.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind">Case Study Project · Year 3</span>
+              <span class="project__name">Hostel Management System</span>
+              <span class="project__text">Five services for students, wardens and administrators. Mine: the rooms and allocation service, where a transfer locks the room so a bed can't be given out twice, plus CI and Docker.</span>
+              <span class="project__meta">C# · ASP.NET Core · React · MySQL · Kafka · Docker · Azure</span>
+            </a>
+            <a class="project" href="https://github.com/it24101502/SE3032-SE3062-IS-GV-project" rel="noopener">
+              <span class="project__img"><img src="assets/works/trap-ai/pc-thumb.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind">Graphics and Intelligent Systems · Year 3</span>
+              <span class="project__name">Trap Setter AI for a 3D game</span>
+              <span class="project__text">A Unity game set in an eight-room bunker. Mine: the level, and an agent that remembers the routes a player repeats and scores where a trap will do the most good.</span>
+              <span class="project__meta">Unity · C# · Utility AI</span>
+            </a>
+            <a class="project" href="https://github.com/ChandiraVihan/Capricorn_Adventures-backend" rel="noopener">
+              <span class="project__img"><img src="assets/works/capricorn/pc-thumb.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind">Team project · 2026</span>
+              <span class="project__name">Capricorn Adventures</span>
+              <span class="project__text">A booking platform for a hotel and adventure-tour business. Mine: places nearby from Google Places, adventures ranked by distance, car rental that copes when the partner is down, and the guest checkout, with 34 unit tests.</span>
+              <span class="project__meta">Java · Spring Boot · React · PostgreSQL · JUnit</span>
+            </a>
+            <a class="project" href="https://github.com/s-nimlaka/topcinnamon-backend" rel="noopener">
+              <span class="project__img"><img src="assets/works/topcinnamon/pc-thumb.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind">Team project · Year 2</span>
+              <span class="project__name">TopCinnamon</span>
+              <span class="project__text">An online shop for Sri Lankan cinnamon, and the team's first full-stack app. Mine: sign-up and login with duplicate-account checks, a user dashboard, and the cart page with live totals.</span>
+              <span class="project__meta">Java · Spring Boot · JPA · MySQL · React</span>
+            </a>
+          </div>
+
+          <h3 class="subheading projects-wrap__group">Parallel Computing labs</h3>
+          <p class="projects-wrap__lead">My own lab work for SE3082. Each one links to the code, with notes on how to build and run it.</p>
+          <div class="projects">
+            <a class="project" href="https://github.com/s-nimlaka/SE3082-2026-sem02-Lab07" rel="noopener">
+              <span class="project__img"><img src="assets/works/mpi-sum/pc-thumb.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind">Parallel Computing lab · C</span>
+              <span class="project__name">Parallel sum with MPI collectives</span>
+              <span class="project__text">One million numbers summed across 2 to 8 processes, rewritten six ways with broadcast, scatter, gather, reduce, all-reduce and scan.</span>
+              <span class="project__meta">C · MPI · Make</span>
+            </a>
+            <a class="project" href="https://github.com/s-nimlaka/SE3082-2026-sem02-Lab08" rel="noopener">
+              <span class="project__img"><img src="assets/works/mpi-pi/pc-thumb.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind">Parallel Computing lab · C++</span>
+              <span class="project__name">Monte Carlo π and benchmarking</span>
+              <span class="project__text">π estimated across many processes, a deadlock demo, buffered sends, and a timing script with charts in Python.</span>
+              <span class="project__meta">C++ · MPI · Bash · Python</span>
+            </a>
+            <a class="project" href="https://github.com/s-nimlaka/SE3082-2026-sem02-Lab09" rel="noopener">
+              <span class="project__img"><img src="assets/works/cuda/pc-thumb.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind">Parallel Computing lab · CUDA</span>
+              <span class="project__name">GPU kernels with CUDA</span>
+              <span class="project__text">From a first GPU hello-world to multiplying a 10,000 × 10,000 matrix, written and run in a Colab notebook on an NVIDIA GPU.</span>
+              <span class="project__meta">CUDA · C++ · Google Colab</span>
+            </a>
+          </div>
+          <p class="projects-wrap__more"><a class="textlink" href="https://github.com/s-nimlaka" rel="noopener">Everything on GitHub</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Profile -->
+    <section class="sheet sheet--profile" id="profile" aria-labelledby="profile-title">
+      <div class="sheet__inner sheet__inner--wide">
+        <div class="works-head">
+          <h2 class="heading" id="profile-title" data-rise><span class="ph">Profile</span></h2>
+        </div>
+        <div class="profile">
+          <figure class="profile__photo">
+            <img src="assets/photo/sandil-nimlaka-800.webp" srcset="assets/photo/sandil-nimlaka-400.webp 400w, assets/photo/sandil-nimlaka-800.webp 800w" sizes="(max-width: 720px) 160px, 260px" width="800" height="882" loading="lazy" decoding="async" alt="Sandil Nimlaka">
+          </figure>
+          <dl class="profile__facts">
+            <div><dt>Looking for</dt><dd>An internship in software, testing or data</dd></div>
+            <div><dt>Availability</dt><dd>Can start now · on-site in Colombo, hybrid or remote</dd></div>
+            <div><dt>Studying</dt><dd>BSc (Hons) in Computer Science, SLIIT · Year 3, graduating 2028</dd></div>
+            <div><dt>Languages</dt><dd>Sinhala (native) · English (fluent)</dd></div>
+          </dl>
+          <ol class="profile__timeline">
+            <li><span class="profile__when">2024 – 2028</span><span class="profile__what"><b>SLIIT</b><span>BSc (Hons) in Computer Science, now in Year 3. Coursework includes Software Testing and QA, Software Engineering, Parallel Computing, Graphics and Visualization, and Intelligent Systems.</span></span></li>
+            <li><span class="profile__when">2025</span><span class="profile__what"><b>TopCinnamon</b><span>Year 2 team project: sign-up, login and the cart, in Spring Boot and React</span></span></li>
+            <li><span class="profile__when">2026</span><span class="profile__what"><b>Capricorn Adventures</b><span>Team project: places nearby, recommendations and car rental</span></span></li>
+            <li><span class="profile__when">2026</span><span class="profile__what"><b>Year 3 projects</b><span>Hostel Management System, Trap Setter AI in Unity, and Parallel Computing labs in MPI and CUDA</span></span></li>
+          </ol>
+          <div class="profile__actions">
+            <a class="btn" href="assets/cv/sandil-nimlaka-cv.pdf" download="Sandil_Nimlaka_De_Silva_CV.pdf" data-cv hidden>Download my CV (PDF)</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/sandil-nimlaka-0440022b1/" rel="noopener">LinkedIn</a>
+            <a class="btn btn--ghost" href="https://github.com/s-nimlaka" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Scene 3 -->
+    <section class="reel reel--gallery" data-reel="gallery" aria-label="Closing">
+      <div class="reel__stage">
+        <p class="act">Act III　Thank you</p>
+        <p class="caption" data-in=".14" data-out=".46"><span class="ph">Thank you</span><br><span class="ph">for watching.</span></p>
+        <div class="closing" data-in=".6" data-out="2">
+          <p class="closing__line"><span class="ph">The next commit,</span> <span class="ph">with your team.</span></p>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Contact and footer -->
+    <section class="sheet sheet--contact" id="contact" aria-labelledby="contact-title">
+      <div class="sheet__inner">
+        <div class="contact">
+          <h2 class="vertical-title" id="contact-title" data-rise><span class="ph">Let's talk about</span><br><span class="ph">an internship.</span></h2>
+          <div class="contact__ways">
+            <p>Email or LinkedIn is the quickest way to reach me.</p>
+            <a class="mail" href="mailto:nimlakasandil@gmail.com">nimlakasandil@gmail.com</a>
+            <div class="contact__buttons">
+              <a class="btn" href="mailto:nimlakasandil@gmail.com?subject=Internship">Send an email</a>
+              <a class="btn btn--ghost" href="https://www.linkedin.com/in/sandil-nimlaka-0440022b1/" rel="noopener">Message on LinkedIn</a>
+            </div>
+          </div>
+          <div class="contact__more">
+            <h3 class="subheading">Links</h3>
+            <ul class="docs">
+              <li data-cv hidden><a href="assets/cv/sandil-nimlaka-cv.pdf" download="Sandil_Nimlaka_De_Silva_CV.pdf">CV</a><span>PDF</span></li>
+              <li><a href="https://github.com/s-nimlaka" rel="noopener">GitHub</a><span>s-nimlaka</span></li>
+              <li><a href="https://www.linkedin.com/in/sandil-nimlaka-0440022b1/" rel="noopener">LinkedIn</a><span>Sandil Nimlaka</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer" id="footer">
+        <div class="footer__inner">
+          <p>Software, testing and data</p>
+          <nav class="footer__links" aria-label="Footer">
+            <a href="#works">Work</a>
+            <a href="#services">Skills</a>
+            <a href="#profile">Profile</a>
+            <a href="#contact">Contact</a>
+            <a href="https://github.com/s-nimlaka" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/sandil-nimlaka-0440022b1/" rel="noopener">LinkedIn</a>
+          </nav>
+          <p class="footer__copy">&copy; 2026 Sandil Nimlaka</p>
+        </div>
+        <p class="wordmark" id="wordmark" aria-hidden="true"><span class="ph">Sandil</span></p>
+      </footer>
+    </section>
+  </main>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursor-label"></span></div>
+
+  <noscript>
+    <p class="noscript">This page needs JavaScript for the film and the project browser. Everything else, including contact links, is below.</p>
+    <style>.loader { display: none; }</style>
+  </noscript>
+</body>
+</html>
