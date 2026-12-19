@@ -21,7 +21,7 @@
     // because iOS seeks video slowly. Build both with tools/encode-scenes.mjs.
     scenes: {
       orbit: { video: 'assets/video/scene-1-orbit.mp4', sequence: { path: 'assets/sequence/orbit/', frames: 120 } },
-      builder: { video: 'assets/video/scene-2-builder.mp4', sequence: { path: 'assets/sequence/builder/', frames: 120 } },
+      builder: { video: 'assets/video/scene-2-builder.mp4', sequence: { path: 'assets/sequence/builder/', frames: 90 } },
       gallery: { video: 'assets/video/scene-3-gallery.mp4', sequence: { path: 'assets/sequence/gallery/', frames: 120 } },
     },
   };
